@@ -23,7 +23,7 @@ Create a pull request for the current branch using GitHub MCP tools. Use `gh` CL
 
 ### 2. Choose the PR title format
 
-Check whether the target repo has a `CLAUDE.md` declaring a title convention (e.g. `sysdig-backend/CLAUDE.md` specifies `[JIRA-ID] Description`). **Project convention wins**.
+Check whether the target repo has a `CLAUDE.md` declaring a title convention (e.g. `[JIRA-ID] Description`). **Project convention wins**.
 
 - **If the repo specifies a convention**, use it verbatim. Extract the Jira ID from the branch name or the most recent commit message if needed.
 - **Otherwise**, default to conventional commits: `feat(#123): add user authentication`, `fix(owner/repo#45): ...`, etc.
@@ -62,13 +62,7 @@ After creation, always run:
 gh pr edit <number> --add-assignee dkutsanov
 ```
 
-Additionally, when the PR is in the `draios/backend` repo and the diff touches alerting domain code (files under `alerting/alert-manager/`, `alerting/alert-notifier/`, `alerting-api/`, or any other alerting-related module), also run:
-
-```
-gh pr edit <number> --add-label "alerts&events"
-```
-
-The team uses this label to track alerting-related changes.
+Then apply any extra labels that the loaded `CLAUDE.md` instructions ask for.
 
 ### 6. Report the PR URL
 

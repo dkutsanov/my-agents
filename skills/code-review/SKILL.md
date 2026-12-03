@@ -95,7 +95,7 @@ Total files changed: <n>
 
 ### Fetch Ticket Context
 
-Scan the PR title, branch name, and recent commit messages for a Jira ticket ID (pattern `[A-Z]+-\d+`, e.g. `SMPROD-12345`, `SP-1234`, `SSPROD-67890`).
+Scan the PR title, branch name, and recent commit messages for a Jira ticket ID (pattern `[A-Z]+-\d+`, e.g. `PROJ-1234`).
 
 If one is found, fetch the ticket **before** Phase 1 using the `jira-tool` skill. The ticket usually contains acceptance criteria, design decisions, and constraints that are NOT visible in the diff alone. Skipping this step means the Branch Brief is inferred from code only, which misses intent mismatches.
 

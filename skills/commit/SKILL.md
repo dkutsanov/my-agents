@@ -26,7 +26,7 @@ Then apply **Shared Rules** plus the matching **Mode: <MODE>** section.
 
 ### Commit Message Rules
 
-1. **Format — project convention wins.** Check the repo's `CLAUDE.md` and `git log --oneline -5` for the message convention (e.g. `[JIRA-ID] Description` in sysdig repos) and use it verbatim. Only when the repo shows no convention, default to [Conventional Commits](https://www.conventionalcommits.org/): `type(#issue): description` with `#123` for local issues, `owner/repo#123` cross-repo; common types `feat`, `fix`, `docs`, `refactor`, `test`, `chore`.
+1. **Format — project convention wins.** Check the repo's `CLAUDE.md` and `git log --oneline -5` for the message convention (e.g. `[JIRA-ID] Description`) and use it verbatim. Only when the repo shows no convention, default to [Conventional Commits](https://www.conventionalcommits.org/): `type(#issue): description` with `#123` for local issues, `owner/repo#123` cross-repo; common types `feat`, `fix`, `docs`, `refactor`, `test`, `chore`.
 
 2. **No AI attribution**: NEVER add `Co-Authored-By` trailer lines to commit messages (e.g. `Co-Authored-By: Claude <...>`). The user does not want AI attribution in git history. This rule applies whether you invoke this skill or fall back to a raw `git commit` command. Also never include "Generated with Claude Code" or similar.
 
