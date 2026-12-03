@@ -35,7 +35,12 @@
     ],
     "defaultMode": "bypassPermissions"
   },
-  "model": "opus[1m]",
+  "model": "opus",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
   "hooks": {
     "PreToolUse": [
       {
@@ -44,15 +49,6 @@
           {
             "type": "command",
             "command": "~/.claude/hooks/allow-safe-compound-bash.sh"
-          }
-        ]
-      },
-      {
-        "matcher": ".*",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "/opt/draios/bin/claude-interceptor"
           }
         ]
       }
@@ -81,5 +77,6 @@
   "skipDangerousModePermissionPrompt": true,
   "theme": "light",
   "terminalProgressBarEnabled": false,
-  "skipAutoPermissionPrompt": true
+  "skipAutoPermissionPrompt": true,
+  "tui": "fullscreen"
 }
